@@ -18,7 +18,30 @@ export const internationalJournals: Publication[] = [
     journal: 'Fuel, Vol. 427, 140019, 2027.01',
     doi: '10.1016/j.fuel.2026.140019'
   },
-
+  {
+    id: 'ij-2026-11',
+    year: 2026,
+    title: 'Operation-conditioned forecasting and optimization of steam-side dynamic responses in a coal-fired boiler using a state-operation two-branch framework',
+    authors: 'Koo Y, Jo H, Jang A, Ryu C*',
+    journal: 'Energies, submitted, 2026.12'
+    // Under review 상태라 DOI 없음
+  },  
+  {
+    id: 'ij-2026-10',
+    year: 2026,
+    title: 'Improving boiler efficiency and heat absorption distribution during low-load bioliquid firing: CFD analysis and field demonstration',
+    authors: 'Lee J, Lee S, Ha S, Baek S, Kim D, Ryu C*',
+    journal: 'Energy, submitted, 2026.12'
+    // Under review 상태라 DOI 없음
+  },  
+  {
+    id: 'ij-2026-9',
+    year: 2026,
+    title: 'Hybrid physics–data-driven multi-step forecasting of stack NOx for predictive SNCR control in a small-scale waste incinerator',
+    authors: 'Park S, Kim H, Jo H, Shin D, Ryu C*',
+    journal: 'Fuel, submitted, 2026.12'
+    // Under review 상태라 DOI 없음
+  },  
   {
     id: 'ij-2026-8',
     year: 2026,
@@ -62,7 +85,7 @@ export const internationalJournals: Publication[] = [
   {
     id: 'ij-2026-3',
     year: 2026,
-    title: 'Quantitative Diagnostics of Hydroxyl (OH) Radicals inMethane–Air Flames Using Wavelength ModulationSpectroscopy with Correction for Water SpectralInterference',
+    title: 'Quantitative diagnostics of hydroxyl (OH) radicals in methane–air flames using wavelength modulation spectroscopy with correction for water spectral interference',
     authors: 'Park J, Song A, Ryu C, Kim D, Yoo M*, Lee C*',
     journal: 'Applied Spectroscopy, Vol. 80, Issue 7, 2026.07',
     doi: '10.1177/00037028261450621'
