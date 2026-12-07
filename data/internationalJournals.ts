@@ -9,7 +9,6 @@ export const internationalJournals: Publication[] = [
     journal: 'Fuel, Vol. 431, 142031, 2027.03',
     doi: '10.1016/j.fuel.2026.142031'
   }, 
-
   {
     id: 'ij-2027-1',
     year: 2027,
@@ -299,14 +298,6 @@ export const internationalJournals: Publication[] = [
     authors: 'Jo H, Kang K, Park JK, Ryu C*, Ahn H, Go Y',
     journal: 'Journal of Mechanical Science and Technology, Vol. 34(2), pp.917-930, 2020.02',
     doi: '10.1007/s12206-020-0141-4'
-  },
-  {
-    id: 'ij-2020-7',
-    year: 2020,
-    title: 'Biochar-induced metal immobilization and soil biogeochemical process: An integrated mechanistic approach',
-    authors: 'El-Naggar A, Lee M-H, Hur J, Lee YH, Igalavithana AD, Shaheen SM, Ryu C, Rinklebe J, Tsang DCW*, Ok YS*',
-    journal: 'Science of The Total Environment, Vol. 698(1), 134112, 2020.01',
-    doi: '10.1016/j.scitotenv.2019.134112'
   },
   // 2019
   {
