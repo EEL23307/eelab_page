@@ -99,6 +99,11 @@ const Photos: React.FC = () => {
       src: "photos/photo2605.jpg",
       date: "2026.05"
     },
+    {
+      id: 18,
+      src: "photos/photo2611.jpg",
+      date: "2026.11"
+    },
   ];
 
   // ID 역순(최신순) 자동 정렬
